@@ -1,0 +1,6 @@
+/wall-rvalue/
+│
+├── index.html        ← Modern UI layout
+├── style.css         ← Clean, responsive styling
+├── app.js            ← All calculation logic (converted from Python)
+└── materials.json    ← Converted from w_insulation_data.txt

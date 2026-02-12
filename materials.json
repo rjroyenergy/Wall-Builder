@@ -1,0 +1,15 @@
+[
+  { "Material": "Vinyl siding", "R_per_inch": 0.06 },
+  { "Material": "Wood - soft", "R_per_inch": 0.38 },
+  { "Material": "Fiberglass", "R_per_inch": 3.70 },
+  { "Material": "Drywall / Gypsum board", "R_per_inch": 0.45 },
+  { "Material": "Polyisocyanurate (foil-faced)", "R_per_inch": 6.00 },
+  { "Material": "Extruded Polystyrene (XPS)", "R_per_inch": 5.00 },
+  { "Material": "Expanded Polystyrene (EPS)", "R_per_inch": 4.00 },
+  { "Material": "Cellulose (dense pack)", "R_per_inch": 3.70 },
+  { "Material": "Mineral Wool", "R_per_inch": 4.30 },
+  { "Material": "OSB", "R_per_inch": 0.50 },
+  { "Material": "Plywood", "R_per_inch": 0.63 },
+  { "Material": "Concrete", "R_per_inch": 0.08 },
+  { "Material": "Brick", "R_per_inch": 0.20 }
+]

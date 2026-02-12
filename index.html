@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Effective R‑Value Calculator – Wall Assembly</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="app-header">
+        <h1>Effective R‑Value Calculator</h1>
+        <h2>Wall Assembly (Exterior → Interior)</h2>
+    </header>
+
+    <main class="app-container">
+
+        <!-- LEFT COLUMN -->
+        <section class="left-column">
+
+            <!-- Layers Table -->
+            <div class="card">
+                <h3>Wall Layers</h3>
+
+                <table id="layers-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Material</th>
+                            <th>Thickness (in)</th>
+                            <th>R / inch</th>
+                            <th>R Value</th>
+                        </tr>
+                    </thead>
+                    <tbody id="layers-body"></tbody>
+                </table>
+
+                <div class="button-row">
+                    <button id="add-row-btn" class="btn">Insert Layer Below</button>
+                    <button id="delete-row-btn" class="btn btn-danger">Delete Selected Layer</button>
+                </div>
+            </div>
+
+            <!-- Film Coefficients -->
+            <div class="card">
+                <h3>Film Coefficients</h3>
+
+                <div class="form-row">
+                    <label>Exterior Film Coefficient</label>
+                    <input id="ext-film" type="number" step="0.00001" value="0.17035">
+                </div>
+
+                <div class="form-row">
+                    <label>Interior Film Coefficient</label>
+                    <input id="int-film" type="number" step="0.00001" value="0.68139">
+                </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="card">
+                <h3>R‑Value Summary</h3>
+                <p id="nominal-r">Nominal R Value: R0.00</p>
+                <p id="effective-r">Effective Wall Cavity R Value: R0.00</p>
+            </div>
+
+            <!-- Visual Layer Diagram -->
+            <div class="card">
+                <h3>Visual Layer Diagram</h3>
+                <div id="layer-visual"></div>
+            </div>
+
+        </section>
+
+        <!-- RIGHT COLUMN -->
+        <section class="right-column">
+
+            <div class="card">
+                <h3>Framing</h3>
+
+                <div class="form-row">
+                    <label>Framing Material</label>
+                    <select id="framing-material"></select>
+                </div>
+
+                <div class="form-row">
+                    <label>Framing R Value</label>
+                    <span id="framing-r">R0.00</span>
+                </div>
+
+                <div class="form-row">
+                    <label>Framing width (in)</label>
+                    <input id="framing-width" type="number" step="0.01" value="1.5">
+                </div>
+
+                <div class="form-row">
+                    <label>Stud spacing (in)</label>
+                    <input id="stud-spacing" type="number" step="0.01" value="16">
+                </div>
+
+                <div class="form-row">
+                    <label>Interrupted layer</label>
+                    <select id="interrupted-layer"></select>
+                </div>
+
+                <div class="form-row">
+                    <label>% Area</label>
+                    <span id="area-percent">0.0%</span>
+                </div>
+
+                <div class="form-row">
+                    <label>R Value Decrease</label>
+                    <span id="r-decrease">R0.00</span>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
